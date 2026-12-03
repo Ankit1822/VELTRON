@@ -26,7 +26,7 @@ VELTRON is designed around a modern luxury automotive aesthetic. The website foc
 
 - BMW M4 Competition
 - Mercedes-Benz AMG GT
-- Lamborghini Revuelto
+- Lamborghini Sian
 - McLaren 750S
 - Bugatti Chiron
 - Rolls-Royce Phantom
