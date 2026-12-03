@@ -56,7 +56,7 @@ function Intro({ onComplete }) {
             transition={{ duration: 1.2 }}
           >
             <motion.img
-              src="public\images\veltron-wheel.png"
+              src="/images/veltron-wheel.png"
               alt="Veltron luxury Lamborghini wheel"
               draggable="false"
               className="h-[300px] w-[300px] select-none object-contain sm:h-[400px] sm:w-[400px]"
